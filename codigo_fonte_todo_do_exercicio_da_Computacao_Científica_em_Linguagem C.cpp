@@ -211,10 +211,11 @@ void exercicio_1_9_10(){
 	double resultado9 = 1/2 * (pow(sin(x9/2)/x9/2,2));
 	
 	printf("O resultado4 de  para 10e-6 eh igual a \n");
-	printf("s");
-	printf("s");
-	printf("s");
-	printf("s");
+	printf("s%lf\n",resultado5);
+	printf("s%lf\n",resultado6);
+	printf("s%lf\n",resultado7);
+	printf("s%lf\n",resultado8);
+	printf("s%lf\n",resultado9);
 }
 
 int main(){
